@@ -1,0 +1,84 @@
+* {
+    font-style: 'Inter', sans-serif  ;
+}
+
+.texto-principal {
+    font-family:'Playfair Display' , serif;
+    color: #015d49;
+
+}
+
+header {
+    background-color: #015d49;
+}
+
+#menu-cabecalho .nav .nav-link.active {
+    background-color: #fff;
+    color:#015d49;
+}
+
+#menu-cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-produtos .nav-link.active:hover
+{
+    color: #fff;
+}
+
+#carousel img {
+    height: 800px;
+    width: 100%;
+}
+
+#sobre-a-loja {
+    background-color: #b69b59;
+}
+
+#promocao {
+    background-color: #c0b391;
+}
+
+#promocao .card {
+    border-color: #015d49;
+    border-width: 3px;
+    padding: 10px
+}
+
+#produtos .nav-produtos .nav-link.active {
+    background-color: #015d49;
+}
+
+#produtos {
+    background-color: #fbe7b3;
+}
+
+#produtos img {
+    height: 120px;
+    border: 3px solid #015d49;
+}
+
+#produtos .nav-link {
+    color: #b69b59;
+}
+
+#produtos .comprar {
+    background-color: #009e05;
+    color: #fefefe;
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.social-links .bi {
+    color: #015d49;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+#suporte {
+    background-color:#c0b391;
+}
